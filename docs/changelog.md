@@ -1,5 +1,12 @@
 # Release Notes
 
+## 1.13.0 (08-24-2026)
+- Add backorder and stock messaging on the PDP, cart and account order details (#721)
+- Add Featured Promotions callouts on product cards and the PDP (#722)
+- Trim `schema.json` under BigCommerce's 64KB limit and fail the build when it exceeds
+- Fix the Theme Editor showing `i18n.LogoSizeDesc` instead of the logo size description
+- Fix Light, Dark and Black buttons ignoring their own Text and Text Hover settings
+
 ## 1.12.1 (07-03-2026)
 - fix(pbcst): handle multi-root AJAX section response
 
