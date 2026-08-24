@@ -325,7 +325,7 @@ Desktop
 
 Mobile
 
-![Top categories](img/top-categories-mobile.jpg)
+![Top categories](img/Top-categories-mobile.jpg)
 
 To create Top categories, in Page Builder drag and drop the **Layout widget** to the position **home below carousel**. Select the layout change column to 1 and change **layout name** = `TOP CATEGORIES`.
 
@@ -695,7 +695,7 @@ You can read these common instructions in **Setting Up Pets Style Home Page** ch
 
 To display category on left sidebar, in **page builder** > **Theme styles** > **General**. Find **option layout**, select **left-sidebar**.
 
-![left-sidebar](img/left-sidebar.jpg)
+![left-sidebar](img/Left-sidebar.jpg)
 
 ### Banner below sidebar
 
@@ -948,10 +948,10 @@ In **Page Builder** > **Theme Styles** > **Products** > **Product Page**:
 
 ### Custom tabs
 
-![Custom-tab-sample](img\custom-tab-sample.jpg)
+![Custom-tab-sample](img/custom-tab-sample.jpg)
 To add the custom tabs and product pages, edit your product description, click on HTML button to open HTML Source Editor:
 
-![Custom-tab](img\custom-tab.jpg)
+![Custom-tab](img/custom-tab.jpg)
 
 Use the editor in the [link](https://bc-supermarket-docs.papathemes.com/customization/product-page#custom-tabs) to generate HTML for your custom tabs. Click Export HTML button, copy & paste the generated HTML at the end of HTML Source Editor.
 
@@ -1035,7 +1035,7 @@ In **Page Builder** > **Theme Styles** > **Products** > **Image Sizes**:
 
 ### Shipping countdown
 
-![shipping-countdown](img\Shipping-countdown.jpg)
+![shipping-countdown](img/Shipping-countdown.jpg)
 
 To enable shipping countdown, **Theme styles** > **Product page**  find **shipping countdown** field and input your cut off time. Find and copied your timezone from wikipedia `https://en.wikipedia.org/wiki/List_of_tz_database_time_zones` to **timezone** field.
 
@@ -1043,7 +1043,7 @@ Note: The time before cut off the message will show **shipping today** after cut
 
 ### Flash sales
 
-![Flash-sales](img\flash-sales.jpg)
+![Flash-sales](img/flash-sales.jpg)
 
 To create flash sales bar for each product, in **product** select the product that you want to add flash sale bar. 
 
@@ -1061,7 +1061,7 @@ Note:
 
 ### Autoship
 
-![Autoship](img\Autoship.jpg)
+![Autoship](img/Autoship.jpg)
 
 Drag and drop **Layout widget** to the corresponding position, change Column = `1`. Select **Column 1**, set **Padding** = `15 18 15 18`.
 
@@ -1258,11 +1258,11 @@ Watch the instruction video:
 
 Not qualify message
 
-![Not-qualify](\img\not-egilible.jpg)
+![Not-qualify](img/not-egilible.jpg)
 
 Qualify message
 
-![qualify](\img\promotion-qualify.jpg)
+![qualify](img/promotion-qualify.jpg)
 
 In **Marketing** > **Promotion** click on **create** and select **With legacy editor**
 
@@ -1270,11 +1270,11 @@ In **Promotion detail** name your promotion
 
 In **promotion type** select `Orders totaling more than X amount get free shipping to specific shipping zones` at the field **spend at least** type your amount
 
-![free-shipping-editor](\img\free-shipping.jpg)
+![free-shipping-editor](img/free-shipping.jpg)
 
 In **Promotion option** type your message at **Congratulations Banner Message** to display for cart have qualified and type your message for cart have not qualify at **Upsell Banner Message** with format `[your text] %%condition.remaining%% [your text]` then click save
 
-![promotion-message](\img\Promotion-message.jpg)
+![promotion-message](img/Promotion-message.jpg)
 
 
 
