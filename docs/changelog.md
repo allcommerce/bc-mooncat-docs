@@ -1,5 +1,8 @@
 # Release Notes
 
+## 1.13.1 (12-11-2026)
+- Fix the Recently viewed product cards showing `$` instead of the store currency on the struck-through base price (#724)
+
 ## 1.13.0 (08-24-2026)
 - Add backorder and stock messaging on the PDP, cart and account order details (#721)
 - Add Featured Promotions callouts on product cards and the PDP (#722)
